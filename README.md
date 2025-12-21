@@ -128,10 +128,9 @@ Retention Rate = 100 − Churn Rate
 
 -Customer distribution by credit score band
 ### Dashboard Overview 
+The Power BI dashboard includes:
 
 <img width="1015" height="522" alt="ChurnMatrics Dashboard" src="https://github.com/user-attachments/assets/2149ef34-180a-42cf-9660-4f203a80a206" />
-
-The Power BI dashboard includes:
 
 KPI Cards: Total Customers, Churn Rate, Retention Rate
 
